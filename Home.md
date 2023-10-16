@@ -6,7 +6,6 @@ ParExMPC is an open-source toolbox for real-time close-to-optimal Model Predicti
 
 - [Contact](#Contact)
 - [License](#License)
-- [Usage](#usage)
 - [Installation and maintenance](#Installation-and-maintenance)
 - [How to use ParExMPC](#How-to-use-ParExMPC)
 - [Further reading](#Further-reading)
