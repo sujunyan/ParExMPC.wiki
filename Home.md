@@ -1,1 +1,48 @@
-Welcome to the ParExMPC wiki!
+# ParExMPC
+
+ParExMPC is an open-source toolbox for real-time close-to-optimal Model Predictive Control (MPC) design providing [MATLAB](https://www.mathworks.com/products/matlab.html)-based user interface ans tailored C-code solver. 
+
+## Table of Contents
+
+- [Contact](#Contact)
+- [License](#License)
+- [Usage](#usage)
+- [Installation and maintenance](#Installation-and-maintenance)
+- [How to use ParExMPC](#How-to-use-ParExMPC)
+- [Further reading](#Further-reading)
+
+##  Contact
+Questions and comments should be addressed to:
+[Yuning Jiang](xxx), [Kristina Fedorova](https://www.uiam.sk/~oravec/?show_id=3&lang=en), [Junyan Su](XXX), [Juraj Oravec](https://www.uiam.sk/~oravec/?show_id=3&lang=en), [Boris Houska](xxx), [Coli N. Jones](xxx).
+
+##  License 
+
+Disclaimer: ParExMPC toolbox is licensed under the [MIT License](https://opensource.org/licenses/MIT). Please review the license before using the ParExMPC toolbox.
+
+###  How to cite ParExMPC
+
+ParExMPC is introduecd in the paper submitted to journal [Optimal Control Applications and Methods](https://onlinelibrary.wiley.com/journal/10991514)](https://onlinelibrary.wiley.com/journal/10991514).
+
+BibTex entry for use in Latex with:
+
+    @article{ParExMPC,
+    author = {Yuning Jiang and Kristina Fedorova and Junyan Su and Juraj Oravec and Boris Houska and Colin N. JOnes},
+    title = {ParExMPC -- A Real-Time Parallelizable Explicit MPC Toolbox for Embedded Systems (submitted)},
+    journal = {Optimal Control Applications and Methods},
+    year = {2023},
+    publisher = {John Wiley & Sons Ltd},
+    issn = {1099-1514}
+    } 
+
+## Installation and maintenance
+
+* [Installation and maintenance](xxx)
+* [Changelog](xxx)
+
+## How to use ParExMPC
+
+* [ParExMPC DEMO](XXX)
+
+## Further reading
+
+* [Multi-Parametric Toolbox (MPT)](https://www.mpt3.org/)
