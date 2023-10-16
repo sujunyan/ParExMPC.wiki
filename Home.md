@@ -21,7 +21,7 @@ Disclaimer: ParExMPC toolbox is licensed under the [MIT License](https://opensou
 
 ###  How to cite ParExMPC
 
-ParExMPC is introduecd in the paper submitted to journal [Optimal Control Applications and Methods](https://onlinelibrary.wiley.com/journal/10991514)](https://onlinelibrary.wiley.com/journal/10991514).
+ParExMPC is introduecd in the paper submitted to journal [Optimal Control Applications and Methods](https://onlinelibrary.wiley.com/journal/10991514).
 
 BibTex entry for use in Latex with:
 
