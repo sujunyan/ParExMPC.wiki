@@ -44,5 +44,5 @@ BibTex entry for use in Latex with:
 
 ## References
 
-* [ALADIN-related papers](https://github.com/sujunyan/ParExMPC/wiki/References)
+* [related papers about ALADIN](https://github.com/sujunyan/ParExMPC/wiki/References)
 * [Multi-Parametric Toolbox (MPT)](https://www.mpt3.org/)
