@@ -1,6 +1,6 @@
 # ParExMPC
 
-ParExMPC is an open-source toolbox for real-time close-to-optimal Model Predictive Control (MPC) design providing [MATLAB](https://www.mathworks.com/products/matlab.html)-based user interface ans tailored C-code solver. 
+ParExMPC is an open-source toolbox for real-time close-to-optimal Model Predictive Control (MPC) design providing [MATLAB](https://www.mathworks.com/products/matlab.html)-based user interface and tailored C-code solver. 
 
 ## Table of Contents
 
@@ -12,7 +12,7 @@ ParExMPC is an open-source toolbox for real-time close-to-optimal Model Predicti
 
 ##  Contact
 Questions and comments should be addressed to:
-[Yuning Jiang](xxx), [Kristina Fedorova](https://www.uiam.sk/~oravec/?show_id=3&lang=en), [Junyan Su](XXX), [Juraj Oravec](https://www.uiam.sk/~oravec/?show_id=3&lang=en), [Boris Houska](xxx), [Coli N. Jones](xxx).
+[Yuning Jiang](https://people.epfl.ch/yuning.jiang?lang=en), [Kristina Fedorova](https://www.uiam.sk/~oravec/?show_id=3&lang=en), [Junyan Su](XXX-TODO), [Juraj Oravec](https://www.uiam.sk/~oravec/?show_id=3&lang=en), [Boris Houska](https://faculty.sist.shanghaitech.edu.cn/faculty/boris/), [Colin N. Jones](https://people.epfl.ch/colin.jones).
 
 ##  License 
 
@@ -20,12 +20,12 @@ Disclaimer: ParExMPC toolbox is licensed under the [MIT License](https://opensou
 
 ###  How to cite ParExMPC
 
-ParExMPC is introduecd in the paper submitted to journal [Optimal Control Applications and Methods](https://onlinelibrary.wiley.com/journal/10991514).
+ParExMPC is introduced in the paper submitted to the journal [Optimal Control Applications and Methods](https://onlinelibrary.wiley.com/journal/10991514).
 
 BibTex entry for use in Latex with:
 
     @article{ParExMPC,
-    author = {Yuning Jiang and Kristina Fedorova and Junyan Su and Juraj Oravec and Boris Houska and Colin N. JOnes},
+    author = {Yuning Jiang and Kristina Fedorova and Junyan Su and Juraj Oravec and Boris Houska and Colin N. Jones},
     title = {ParExMPC -- A Real-Time Parallelizable Explicit MPC Toolbox for Embedded Systems (submitted)},
     journal = {Optimal Control Applications and Methods},
     year = {2023},
