@@ -20,4 +20,4 @@ Learn more on how to design the real-time MPC using ALADIN.
 ## Further reading on ALADIN implementation and applications
 
 * [A. Engelmann - Y. Jiang - H. Benner - R. Ou, B. Houska - T. Faulwasser: ALADIN-alpha -- An open-source MATLAB toolbox for distributed non-convex optimization. Optimal Control Applications and Methods, pp. 4-22, 2021.](https://onlinelibrary.wiley.com/doi/full/10.1002/oca.2811) - introduces a generalized ALADIN-based distributed and decentralized non-convex solver.
-
+* [A. Engelmann - T. Mühlpfordt - Y. Jiang - B. Houska - T. Faulwasser: Distributed AC optimal power flow using ALADIN. IFAC-PapersOnLine, vol. 50, pp. 5536-5541, 2017.](https://www.sciencedirect.com/science/article/pii/S2405896317315823)
