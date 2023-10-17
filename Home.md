@@ -40,7 +40,7 @@ BibTex entry for use in Latex with:
 
 ## How to use ParExMPC
 
-* [ParExMPC DEMO](XXX)
+* [ParExMPC DEMO](https://github.com/sujunyan/ParExMPC/wiki/How-to-use-ParExMPC)
 
 ## References
 
