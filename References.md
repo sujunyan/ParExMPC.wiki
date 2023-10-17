@@ -11,7 +11,7 @@ Learn more on how to design the real-time MPC using ALADIN.
 * [B. Houska - Y. Jiang: Distributed Optimization and Control with ALADIN. In: Recent Advances in Model Predictive Control. Lecture Notes in Control and Information Sciences, vol. 485, pp. 135-163, Springer, Cham., 2021.](https://link.springer.com/chapter/10.1007/978-3-030-63281-6_6) - overview of distributed optimization and control algorithms based on the ALADIN method.
 * [B. Houska - J. Shi: Distributed MPC with ALADIN--A Tutorial. Preprints of the American Control Conference (ACC), Atlanta, GA, USA, pp. 358-363, 2022.](https://ieeexplore.ieee.org/document/9867182) - a tutorial paper introducing ALADIN and its application to distributed MPC design.
 
-## Extensions on ALADIN-based MPC design:
+## Theorecial backgrounds on ALADIN-based MPC design:
 
 * [J. Oravec - Y. Jiang - B. Houska - M. Kvasnica: Parallel Explicit MPC for Hardware with Limited Memory. Preprints of the 20th IFAC World Congress, Toulouse, France, vol. 20, pp. 3356-3361, 2017.](https://www.sciencedirect.com/science/article/pii/S2405896317308741) - original paper introducing parallel explicit MPC design with fixed complexity.
 * [J. Shi - Y. Jiang - J. Oravec - B. Houska: Parallel MPC for Linear Systems with State and Input Constraints. IEEE Control Systems Letters, vol. 7, pp. 229-234, 2022.](https://ieeexplore.ieee.org/document/9815081) - introducing the guaranteed state constraint satisfaction.
