@@ -1,7 +1,7 @@
 ### Prerequisites
 
-MATLAB R2022a or later. 
-ParExMPC depends on [MPT toolbox](https://www.mpt3.org/) and its dependencies. 
+MATLAB R2023a or later. 
+ParExMPC depends on the [MPT toolbox](https://www.mpt3.org/) and its dependencies. 
 
 ### Installation instructions
 
@@ -9,13 +9,11 @@ We strongly recommend installing MPTplus using a [tbxManager](https://www.tbxman
 
     tbxmanager install parexmpc
 
-Otherwise, [download the latest release](https://github.com/sujunyan/ParExMPC/releases) of the ParExMPC package, unpack the package in the target directory, and set and save the corresponding path in MATLAB. In `MATLAB`, in its `Command Window` call:
-
-    TODO
+Otherwise, manually [download the latest release](https://github.com/sujunyan/ParExMPC/releases) of the ParExMPC package, unpack the package in the target directory, and set and save the corresponding path in MATLAB. 
 
 ###  Updating
 
-To update ParExMPC call:
+To update the ParExMPC call:
 
 `tbxmanager update parexmpc`
 
