@@ -26,7 +26,7 @@ BibTex entry for use in Latex with:
 
     @article{ParExMPC,
     author = {Yuning Jiang and Kristina Fedorova and Junyan Su and Juraj Oravec and Boris Houska and Colin N. Jones},
-    title = {ParExMPC -- A Real-Time Parallelizable Explicit MPC Toolbox for Embedded Systems (submitted)},
+    title = {ParExMPC -- A Real-Time Parallelizable Explicit MPC Toolbox for Embedded Systems (under review)},
     journal = {Optimal Control Applications and Methods},
     year = {2023},
     publisher = {John Wiley & Sons Ltd},
