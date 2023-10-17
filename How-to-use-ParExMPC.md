@@ -44,7 +44,12 @@ where the generated C-code is located in the folder ``@peMPC/c_code``. Then one 
 [z,lam,u0] = peMPC_controller_mex(x0,mpc0.maxiter,tol,z,lam);
 ```
 
-For a quick start, see the example script `main_cmp_osqp.m`. 
+For a quick start, check the example script `main_cmp_osqp.m`. 
+
+For further support, check help in MATLAB:
+```matlab
+help peMPC
+```
 
 ## Embedded System DEMO
 
