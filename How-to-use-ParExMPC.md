@@ -25,9 +25,9 @@ $$
 
 One can construct a ``pempc`` object in MATLAB via
 
-````matlab
-    mpc0 = peMPC(A,B,Q,R,P,{,optional inputs});
-    mpc0.init;
+```matlab
+mpc0 = peMPC(A,B,Q,R,P,{,optional inputs});
+mpc0.init;
 
 where _A_, _B_ are system dynamics and _Q_, _R_, _P_ respectively are cost parameters in a linear MPC design setting. To generate the C-code, run:
 
