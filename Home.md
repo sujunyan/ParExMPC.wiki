@@ -35,7 +35,7 @@ BibTex entry for use in Latex with:
 
 ## Installation and maintenance
 
-* [Installation and maintenance](https://github.com/sujunyan/ParExMPC/wiki/Maintenance)
+* [Installation and maintenance](https://github.com/sujunyan/ParExMPC/wiki/Installation-and-maintenance)
 * [Changelog](https://github.com/sujunyan/ParExMPC/wiki/Changelog)
 
 ## How to use ParExMPC
