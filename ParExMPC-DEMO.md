@@ -37,6 +37,6 @@ where the generated C-code is located in the folder ``@peMPC/c_code``. Then one 
 
 For a quick start, see the example script `main_cmp_osqp.m`. 
 
-## C code on the embedded system
+## C-code on the embedded system
 
 To see how one can directly use generated C-code on the embedded system, see our _Arduino Example_ located in the folder [arduino example](examples/arduino_example).
