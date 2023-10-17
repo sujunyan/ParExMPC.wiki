@@ -38,9 +38,9 @@ BibTex entry for use in Latex with:
 * [Installation and maintenance](https://github.com/sujunyan/ParExMPC/wiki/Installation-and-maintenance)
 * [Changelog](https://github.com/sujunyan/ParExMPC/wiki/Changelog)
 
-## How to use ParExMPC
+## User Guide 
 
-* [ParExMPC DEMO](https://github.com/sujunyan/ParExMPC/wiki/How-to-use-ParExMPC)
+* [How to use ParExMPC](https://github.com/sujunyan/ParExMPC/wiki/How-to-use-ParExMPC)
 
 ## References
 
