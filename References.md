@@ -1,6 +1,5 @@
 Learn more about how to design the real-time MPC using ALADIN:
-* [B. Houska - J. Frasch - M. Diehl: An augmented Lagrangian based algorithm for distributed nonconvex optimization. SIAM Journal on Optimization, vol. 26, pp. 1101-1127.](https://epubs.siam.org/doi/abs/10.1137/140975991?journalCode=sjope8) 
-- core paper introducing ALADIN
+* [B. Houska - J. Frasch - M. Diehl: An augmented Lagrangian based algorithm for distributed nonconvex optimization. SIAM Journal on Optimization, vol. 26, pp. 1101-1127.](https://epubs.siam.org/doi/abs/10.1137/140975991?journalCode=sjope8) - core paper introducing ALADIN
 * [Y. Jiang - J. Oravec - B. Houska - M. Kvasnica: Parallel MPC for Linear Systems with Input Constraints. IEEE Transactions on Automatic Control, vol. 66, pp. 3401-3408, 2021.](https://ieeexplore.ieee.org/document/9184106) - core reference for ParExMPC implementation
 * [B. Houska - Y. Jiang: Distributed Optimization and Control with ALADIN. In: Recent Advances in Model Predictive Control. Lecture Notes in Control and Information Sciences, vol. 485, pp. 135-163, Springer, Cham., 2021.](https://link.springer.com/chapter/10.1007/978-3-030-63281-6_6) - gives a concise overview of distributed optimization and control algorithms based on the ALADIN method.
 * [B. Houska - J. Shi: Distributed MPC with ALADIN—A Tutorial. Preprints of the American Control Conference (ACC), Atlanta, GA, USA, pp. 358-363, 2022.](https://ieeexplore.ieee.org/document/9867182) - a tutorial paper introducing ALADIN and its application to distributed MPC design.
