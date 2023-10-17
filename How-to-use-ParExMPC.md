@@ -25,7 +25,7 @@ $$
 
 One can construct a ``pempc`` object in MATLAB via
 
-    matlab
+````matlab
     mpc0 = peMPC(A,B,Q,R,P,{,optional inputs});
     mpc0.init;
 
