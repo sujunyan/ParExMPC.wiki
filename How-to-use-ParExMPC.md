@@ -33,15 +33,15 @@ mpc0.init;
 where _A_, _B_ are system dynamics and _Q_, _R_, _P_ respectively are cost parameters in a linear MPC design setting. To generate the C-code, run:
 
 ```matlab
-    mpc0.getMPTfunc;
-    mpc0.toC;
-    mpc0.compile_c;
+mpc0.getMPTfunc;
+mpc0.toC;
+mpc0.compile_c;
 ```
 
 where the generated C-code is located in the folder ``@peMPC/c_code``. Then one can use the MEX function for MPC iteration:
 
 ```matlab
-    [z,lam,u0] = peMPC_controller_mex(x0,mpc0.maxiter,tol,z,lam);
+[z,lam,u0] = peMPC_controller_mex(x0,mpc0.maxiter,tol,z,lam);
 ```
 
 For a quick start, see the example script `main_cmp_osqp.m`. 
