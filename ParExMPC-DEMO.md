@@ -23,22 +23,20 @@ One can construct a ``pempc`` object in MATLAB via
     mpc0 = peMPC(A,B,Q,R,P,{,optional inputs});
     mpc0.init;
 
-where A, B are system dynamics and Q, R, P are cost parameters in a linear MPC setting. To generate c codes, run:
-``` matlab
-mpc0.getMPTfunc;
-mpc0.toC;
-mpc0.compile_c;
-```
-where the generated c code can be found in the folder @peMPC/c_code. Then one can use the MEX function for MPC iteration
-``` matlab
-[z,lam,u0] = peMPC_controller_mex(x0,mpc0.maxiter,tol,z,lam);
-```
+where _A_, _B_ are system dynamics and _Q_, _R_, _P_ respectively are cost parameters in a linear MPC design setting. To generate the C-code, run:
+
+    matlab
+    mpc0.getMPTfunc;
+    mpc0.toC;
+    mpc0.compile_c;
+
+where the generated C-code is located in the folder ``@peMPC/c_code``. Then one can use the MEX function for MPC iteration:
+
+    matlab
+    [z,lam,u0] = peMPC_controller_mex(x0,mpc0.maxiter,tol,z,lam);
+
 For a quick start, see the example script `main_cmp_osqp.m`. 
 
-## C code on Embedded system
+## C code on the embedded system
 
-To see how one can directly use generated c codes on the Embedded system, see our Arduino example in the folder [arduino example](examples/arduino_example).
-
-## Reference
-
-Y. Jiang, J. Oravec, B. Houska and M. Kvasnica, "Parallel MPC for Linear Systems with Input Constraints," in IEEE Transactions on Automatic Control, doi: 10.1109/TAC.2020.3020827.
+To see how one can directly use generated C-code on the embedded system, see our _Arduino Example_ located in the folder [arduino example](examples/arduino_example).
