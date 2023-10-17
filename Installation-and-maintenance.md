@@ -21,7 +21,7 @@ To update the ParExMPC call:
 
 If you wish to uninstall ParExMPC call:
 
-`tbxmanager uninstall mptplus`
+`tbxmanager uninstall parexmpc`
 
 ##  Changelog
 * [Changelog](https://github.com/sujunyan/ParExMPC/wiki/Changelog)
