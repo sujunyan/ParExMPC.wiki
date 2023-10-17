@@ -8,7 +8,7 @@ ParExMPC is an open-source toolbox for real-time close-to-optimal Model Predicti
 - [License](#License)
 - [Installation and maintenance](#Installation-and-maintenance)
 - [How to use ParExMPC](#How-to-use-ParExMPC)
-- [Further reading](#Further-reading)
+- [References](#References)
 
 ##  Contact
 Questions and comments should be addressed to:
@@ -42,6 +42,7 @@ BibTex entry for use in Latex with:
 
 * [ParExMPC DEMO](XXX)
 
-## Further reading
+## References
 
+* [ALADIN-related papers](https://www.mpt3.org/)
 * [Multi-Parametric Toolbox (MPT)](https://www.mpt3.org/)
