@@ -1,4 +1,4 @@
-_ALADIN magic lamp enlightens the darkness through deeper knowledge_, a.k.a.: learn more on how to design the real-time MPC using ALADIN.
+_**ALADIN magic lamp enlightens the darkness through deeper knowledge**_, a.k.a.: learn more on how to design the real-time MPC using ALADIN.
 
 ## Core references on real-time MPC design using the ALADIN method:
 
