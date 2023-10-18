@@ -1,6 +1,6 @@
-Learn more on how to design the real-time MPC using ALADIN.
+_ALADIN Magic Lamp enlightens the darkness through deeper knowledge_, a.k.a.: learn more on how to design the real-time MPC using ALADIN.
 
-## Core references on real-time MPC design using ALADIN method:
+## Core references on real-time MPC design using the ALADIN method:
 
 * [B. Houska - J. Frasch - M. Diehl: An augmented Lagrangian based algorithm for distributed nonconvex optimization. SIAM Journal on Optimization, vol. 26, pp. 1101-1127.](https://epubs.siam.org/doi/abs/10.1137/140975991?journalCode=sjope8) - core paper introducing the ALADIN method.
 * [Y. Jiang - J. Oravec - B. Houska - M. Kvasnica: Parallel MPC for Linear Systems with Input Constraints. IEEE Transactions on Automatic Control, vol. 66, pp. 3401-3408, 2021.](https://ieeexplore.ieee.org/document/9184106) - core reference for theoretical backgrounds of ParExMPC toolbox implementation.
