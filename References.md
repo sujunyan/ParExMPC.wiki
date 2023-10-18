@@ -14,6 +14,7 @@ Learn more on how to design the real-time MPC using ALADIN.
 
 ## Theoretical backgrounds on ALADIN-based MPC design:
 
+* [D. Kouzoupis - R. Quirynen - B. Houska - M. Diehl: A block based ALADIN scheme for highly parallelizable direct optimal control. American Control Conference (ACC), pp. 1124-1129, 2016.](https://ieeexplore.ieee.org/document/7525066) - an early paper introducing the ALADIN method for distributed nonlinear MPC design.
 * [J. Oravec - Y. Jiang - B. Houska - M. Kvasnica: Parallel Explicit MPC for Hardware with Limited Memory. Preprints of the 20th IFAC World Congress, Toulouse, France, vol. 20, pp. 3356-3361, 2017.](https://www.sciencedirect.com/science/article/pii/S2405896317308741) - original paper introducing parallel explicit MPC design with fixed complexity.
 * [J. Shi - Y. Jiang - J. Oravec - B. Houska: Parallel MPC for Linear Systems with State and Input Constraints. IEEE Control Systems Letters, vol. 7, pp. 229-234, 2022.](https://ieeexplore.ieee.org/document/9815081) - introducing the guaranteed state constraint satisfaction.
 * [K. Wang - Y. Jiang - J. Oravec - M. Villanueva - B. Houska: Parallel Explicit Tube Model Predictive Control. 58th IEEE Conference on Decision and Control, Nice, France, pp. 7696-7701, 2019.](https://ieeexplore.ieee.org/document/9029177) - extending ALADIN-based parallel MPC design toward uncertain systems.
@@ -24,7 +25,6 @@ Learn more on how to design the real-time MPC using ALADIN.
 * [A. Engelmann - T. Mühlpfordt - Y. Jiang - B. Houska - T. Faulwasser: Distributed AC optimal power flow using ALADIN. IFAC-PapersOnLine, vol. 50, pp. 5536-5541, 2017.](https://www.sciencedirect.com/science/article/pii/S2405896317315823)
 * [A. Engelmann - Y. Jiang - T. Mühlpfordt - B. Houska - T. Faulwasser: Toward distributed OPF using ALADIN. IEEE Transactions on Power Systems 34 (1), pp. 584-594, 2018.](https://ieeexplore.ieee.org/document/8450020)
 * [A. Engelmann - Y. Jiang - B. Houska - T. Faulwasser: Decomposition of nonconvex optimization via bi-level distributed ALADIN. IEEE Transactions on Control of Network Systems 7 (4), pp. 1848-1858, 2020.](https://ieeexplore.ieee.org/document/9126263)
-* [D. Kouzoupis - R. Quirynen - B. Houska - M. Diehl: A block based ALADIN scheme for highly parallelizable direct optimal control. American Control Conference (ACC), pp. 1124-1129, 2016.](https://ieeexplore.ieee.org/document/7525066) - an early paper on introducing ALADIN method for distributed nonlinear MPC design
 * [Y. Jiang - P. Sauerteig - B. Houska - K. Worthmann: Distributed optimization using ALADIN for MPC in smart grids. IEEE Transactions on Control Systems Technology 29 (5), pp. 2142-2152, 2020.](https://ieeexplore.ieee.org/document/9248021)
 
 
