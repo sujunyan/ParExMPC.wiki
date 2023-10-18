@@ -19,10 +19,12 @@ _**ALADIN magic lamp enlightens the darkness through deeper knowledge**_, a.k.a.
 * [J. Shi - Y. Jiang - J. Oravec - B. Houska: Parallel MPC for Linear Systems with State and Input Constraints. IEEE Control Systems Letters, vol. 7, pp. 229-234, 2022.](https://ieeexplore.ieee.org/document/9815081) - introducing the guaranteed state constraint satisfaction.
 * [K. Wang - Y. Jiang - J. Oravec - M. Villanueva - B. Houska: Parallel Explicit Tube Model Predictive Control. 58th IEEE Conference on Decision and Control, Nice, France, pp. 7696-7701, 2019.](https://ieeexplore.ieee.org/document/9029177) - extending ALADIN-based parallel MPC design toward uncertain systems.
 
-## Further reading on a general ALADIN methods, implementations, and applications
+## Further reading on general ALADIN methods and implementation
 
 * [A. Engelmann - Y. Jiang - H. Benner - R. Ou, B. Houska - T. Faulwasser: ALADIN-alpha -- An open-source MATLAB toolbox for distributed non-convex optimization. Optimal Control Applications and Methods, pp. 4-22, 2021.](https://onlinelibrary.wiley.com/doi/full/10.1002/oca.2811) - introduces a generalized ALADIN-based distributed and decentralized non-convex solver.
 * [A. Engelmann - Y. Jiang - B. Houska - T. Faulwasser: Decomposition of nonconvex optimization via bi-level distributed ALADIN. IEEE Transactions on Control of Network Systems 7 (4), pp. 1848-1858, 2020.](https://ieeexplore.ieee.org/document/9126263) - decentralized non-convex optimization via bi-level distribution of the ALADIN method with decentralized variants of conjugate gradient and alternating direction of multipliers method (ADMM) employed at the inner level.
+
+## Applications and case studies of ALADIN method
 * [A. Engelmann - T. Mühlpfordt - Y. Jiang - B. Houska - T. Faulwasser: Distributed AC optimal power flow using ALADIN. IFAC-PapersOnLine, vol. 50, pp. 5536-5541, 2017.](https://www.sciencedirect.com/science/article/pii/S2405896317315823) - application of the ALADIN method to AC optimal power flow problem.
 * [A. Engelmann - Y. Jiang - T. Mühlpfordt - B. Houska - T. Faulwasser: Toward distributed OPF using ALADIN. IEEE Transactions on Power Systems 34 (1), pp. 584-594, 2018.](https://ieeexplore.ieee.org/document/8450020) - application of the ALADIN method to non-convex AC optimal power flow problems in a distributed fashion.
 * [Y. Jiang - P. Sauerteig - B. Houska - K. Worthmann: Distributed optimization using ALADIN for MPC in smart grids. IEEE Transactions on Control Systems Technology 29 (5), pp. 2142-2152, 2020.](https://ieeexplore.ieee.org/document/9248021) - the ALADIN method tailored to solve optimization problems arising in smart grids.
