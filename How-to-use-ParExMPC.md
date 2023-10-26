@@ -88,10 +88,10 @@ Consider the following MPC design problem.
 
 ```matlab
 % define the problem ------
-Q = [10,0;0,10];
-R = 1;
 A = [0.7115,-0.4345; 0.4345, 0.8853];
 B = [0.2173;0.0573];
+Q = [10,0;0,10];
+R = 1;
 [~,P] = dlqr(A,B,Q,R);
 umin = -5; umax = 5;
 N = 3;
@@ -108,6 +108,8 @@ nsim = 100;
 [nx,nu] = size(B);
 % the tolerance in the MPC iteration
 tol = 1e-4;
+X = [];
+U = [];
 for i = 1:nsim
     % solve the first problem with a large maximum iteration
     if (i == 1)
@@ -119,7 +121,13 @@ for i = 1:nsim
     end
     % simulate one step of the system dynamics
     x0 = A*x0+B*u0;
+    % store control profiles
+    X = [X,x0];
+    U = [U,u0];
 end
+% plot control profiles
+figure (1), hold on, stairs([1:100],X(1,:)), stairs([1:100],X(2,:))
+figure (2), stairs([1:100],U)
 ```
 
 ## Embedded System DEMO
