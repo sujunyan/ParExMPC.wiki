@@ -30,7 +30,7 @@ mpc0 = peMPC(A,B,Q,R,P,{,optional inputs});
 mpc0.init;
 ```
 
-where _A_, _B_ are system dynamics and _Q_, _R_, _P_ respectively are cost parameters in a linear MPC design setting. To generate the C-code, run:
+where $A$, $B$ are system dynamics and $Q$, $R$, and $P$ are cost parameters in a linear MPC design setting, respectively. To generate the ```C-code``` using ```MATLAB```, run:
 
 ```matlab
 mpc0.getMPTfunc;
