@@ -38,15 +38,9 @@ mpc0.toC;
 mpc0.compile_c;
 ```
 
-where the generated C-code is located in the folder ``@peMPC/c_code``. Then one can use the MEX function for MPC iteration:
+After compiling the ```MATLAB``` function ```compile_c.m```, the generated ```C-code``` is located in the folder ``@peMPC/c_code``. Then one can use the MEX function ```peMPC_controller_mex``` for MPC iteration. This function of the ```MATLAB``` API takes the initial point $x_0$, the initial primal $(x^1, u^1)$, and dual $\lambda^1$ as input. Then the MEX function returns the control decision $u_0$ and also the shifted primal and dual variables $z$ and $\lambda$:
 
 ```matlab
-[z,lam,u0] = peMPC_controller_mex(x0,mpc0.maxiter,tol,z,lam);
-```
-
-
-After compiling the ```MATLAB``` function ```compile_c.m```, one can use the MEX function defined below, which takes the initial point $x_0$, the initial primal $(x^1, u^1)$ and dual $\lambda^1$ as input. Then the MEX function returns the control decision $v_0^{\bar{m}}$ and also the shifted primal and dual variables:
-```c
 % Input:
 %   x0: The initial state 
 %   max_iter: The maximum iteration
@@ -60,9 +54,8 @@ After compiling the ```MATLAB``` function ```compile_c.m```, one can use the MEX
 [x,lam,u0] = peMPC_controller_mex(x0,max_iter,tol,x,lam)
 ```
 
-
 Similar to its ```MATLAB``` counterpart, the high-level ```C-code``` function is declared in
-the high-level C-code API:
+the high-level ```C-code``` API:
 ```c
 /**
 * @brief  get the MPC control u0 
