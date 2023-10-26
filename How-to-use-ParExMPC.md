@@ -43,7 +43,13 @@ where the generated C-code is located in the folder ``@peMPC/c_code``. Then one 
 ```matlab
 [z,lam,u0] = peMPC_controller_mex(x0,mpc0.maxiter,tol,z,lam);
 ```
-High level C-code API
+
+
+After compiling the \texttt{MATLAB} function \texttt{compile\_c.m}, one can use the MEX function defined in Listing~\ref{code:matlabAPI}, which takes the initial point $x_0$, the initial primal $(x^1, u^1)$ and dual $\lambda^1$ as input. Then the MEX function returns the control decision $v_0^{\bar{m}}$ and also the shifted primal and dual variable defined in 4) of Algorithm~\ref{alg::dempc}.
+
+
+Similar to its ```MATLAB``` counterpart, the high-level ```C-code``` function is declared in
+the high-level C-code API:
 ```c
 /**
 * @brief  get the MPC control u0 
