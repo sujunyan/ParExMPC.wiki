@@ -84,17 +84,43 @@ help peMPC
 
 ## Tutorial example
 
-tutorial example with time horizon $N=3$ and no state constraints. Consider MPC design problem in~\eqref{eq::mpc}, where:
-\begin{equation*}
-\begin{aligned}
-&A = \begin{bmatrix} 0.7115& -0.4345\\ 0.4345 & 0.8853 \end{bmatrix},
-\quad B =  \begin{bmatrix} 0.2173 \\ 0.0573 \end{bmatrix} , 
-\quad \text{ s.t. } \quad u \in [-5,5], \\
-&P = \begin{bmatrix} 20.2867  &  7.7432 \\ 7.7432  & 33.9237 \end{bmatrix}, 
-\quad Q = \begin{bmatrix} 10 & 0 \\ 0 & 10 \end{bmatrix}, 
-\quad R = 1 .
-\end{aligned}
-\end{equation*}
+Consider the following MPC design problem.
+
+```matlab
+% define the problem ------
+Q = [10,0;0,10];
+R = 1;
+A = [0.7115,-0.4345; 0.4345, 0.8853];
+B = [0.2173;0.0573];
+[~,P] = dlqr(A,B,Q,R);
+umin = -5; umax = 5;
+N = 3;
+x0 = [10;0];
+
+% use the ParExMPC interface ------
+% call help peMPC to see available optional parameters.
+mpc0 = peMPC(A,B,Q,R,P,'umin',umin,'umax',umax,'N',N);
+mpc0 = mpc0.build;
+
+% start of MPC simulation ------
+maxiter = 5;
+nsim = 100;
+[nx,nu] = size(B);
+% the tolerance in the MPC iteration
+tol = 1e-4;
+for i = 1:nsim
+    % solve the first problem with a large maximum iteration
+    if (i == 1)
+        lam = zeros((N+1)*nx,1);
+        z = zeros(N*(nx+nu) + nx ,1);
+        [z,lam,u0] = peMPC_controller_mex(x0,100,tol,z,lam);
+    else
+        [z,lam,u0] = peMPC_controller_mex(x0,maxiter,tol,z,lam);
+    end
+    % simulate one step of the system dynamics
+    x0 = A*x0+B*u0;
+end
+```
 
 ## Embedded System DEMO
 
