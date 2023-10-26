@@ -2,6 +2,7 @@
 
 - [Problem formulation](#Problem-formulation)
 - [Getting Started](#Getting-Started)
+- [Tutorial example](#tutorial-example)
 - [Embedded System DEMO](#Embedded-System-DEMO)
 
 ## Problem formulation
@@ -74,13 +75,26 @@ const double *xin, const double *lam_in,
 double *xout, double *lam_out, double *u0);
 ```
 
-
 For a quick start, check the example script `main_cmp_osqp.m`. 
 
 For further support, check help in MATLAB:
 ```matlab
 help peMPC
 ```
+
+## Tutorial example
+
+tutorial example with time horizon $N=3$ and no state constraints. Consider MPC design problem in~\eqref{eq::mpc}, where:
+\begin{equation*}
+\begin{aligned}
+&A = \begin{bmatrix} 0.7115& -0.4345\\ 0.4345 & 0.8853 \end{bmatrix},
+\quad B =  \begin{bmatrix} 0.2173 \\ 0.0573 \end{bmatrix} , 
+\quad \text{ s.t. } \quad u \in [-5,5], \\
+&P = \begin{bmatrix} 20.2867  &  7.7432 \\ 7.7432  & 33.9237 \end{bmatrix}, 
+\quad Q = \begin{bmatrix} 10 & 0 \\ 0 & 10 \end{bmatrix}, 
+\quad R = 1 .
+\end{aligned}
+\end{equation*}
 
 ## Embedded System DEMO
 
