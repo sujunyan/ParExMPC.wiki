@@ -45,7 +45,20 @@ where the generated C-code is located in the folder ``@peMPC/c_code``. Then one 
 ```
 
 
-After compiling the \texttt{MATLAB} function \texttt{compile\_c.m}, one can use the MEX function defined in Listing~\ref{code:matlabAPI}, which takes the initial point $x_0$, the initial primal $(x^1, u^1)$ and dual $\lambda^1$ as input. Then the MEX function returns the control decision $v_0^{\bar{m}}$ and also the shifted primal and dual variable defined in 4) of Algorithm~\ref{alg::dempc}.
+After compiling the ```MATLAB``` function ```compile_c.m```, one can use the MEX function defined below, which takes the initial point $x_0$, the initial primal $(x^1, u^1)$ and dual $\lambda^1$ as input. Then the MEX function returns the control decision $v_0^{\bar{m}}$ and also the shifted primal and dual variables:
+```c
+% Input:
+%   x0: The initial state 
+%   max_iter: The maximum iteration
+%   tol: The tolerance for the algorithm to terminate
+%   x:  initial guess of primal variable
+%   lam: initial guess of dual variable
+% Output:
+%   x: The shifted primal variable for warm-start
+%   lam: The shifted dual variable for warm-start
+%   u0: The control input computed by the peMPC controller
+[x,lam,u0] = peMPC_controller_mex(x0,max_iter,tol,x,lam)
+```
 
 
 Similar to its ```MATLAB``` counterpart, the high-level ```C-code``` function is declared in
