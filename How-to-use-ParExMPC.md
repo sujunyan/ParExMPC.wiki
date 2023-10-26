@@ -84,7 +84,7 @@ help peMPC
 
 ## Tutorial example
 
-Consider the following MPC design problem.
+Consider the following MPC design problem as follows:
 
 ```matlab
 % define the problem ------
@@ -110,9 +110,9 @@ nsim = 100;
 tol = 1e-4;
 X = [];
 U = [];
-for i = 1:nsim
+for k = 1:nsim
     % solve the first problem with a large maximum iteration
-    if (i == 1)
+    if (k == 1)
         lam = zeros((N+1)*nx,1);
         z = zeros(N*(nx+nu) + nx ,1);
         [z,lam,u0] = peMPC_controller_mex(x0,100,tol,z,lam);
@@ -121,7 +121,6 @@ for i = 1:nsim
     end
     % simulate one step of the system dynamics
     x0 = A*x0+B*u0;
-    % store control profiles
     X = [X,x0];
     U = [U,u0];
 end
