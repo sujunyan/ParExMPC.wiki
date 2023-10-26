@@ -43,6 +43,25 @@ where the generated C-code is located in the folder ``@peMPC/c_code``. Then one 
 ```matlab
 [z,lam,u0] = peMPC_controller_mex(x0,mpc0.maxiter,tol,z,lam);
 ```
+High level C-code API
+```c
+/**
+* @brief  get the MPC control u0 
+* @param  *x0:         nx x 1 vector, the initial state 
+* @param  max_iter:    the max number of iteration
+* @param  tol:         if norm(xi-y) < tol, terminate the process
+* @param  *xin:        (N*(nx+nu)+nx)x1 vector: the initial guess of primal variable y 
+* @param  *lam_in:     (N*nx+nx)x1 vector: the initial guess of dual variable lam 
+* @retval *xout:       (N*(nx+nu)+nx)x1 vector: the shifted primal variable for warm-start in the next sampling time
+* @retval *lam_out:    (N*nx+nx)x1 vector: the shifted dual variable for warm-start in the next sampling time
+* @retval *u0:         the control input  
+*/
+void pempc_get_control(
+const double *x0, size_t max_iter, double tol, 
+const double *xin, const double *lam_in, 
+double *xout, double *lam_out, double *u0);
+```
+
 
 For a quick start, check the example script `main_cmp_osqp.m`. 
 
