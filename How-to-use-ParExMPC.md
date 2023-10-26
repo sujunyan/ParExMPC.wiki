@@ -24,14 +24,16 @@ $$
 
 ## Getting Started
 
-One can construct a ``pempc`` object in MATLAB via
+One can construct an object of the class ``peMPC`` in MATLAB by calling:
 
 ```matlab
 mpc0 = peMPC(A,B,Q,R,P,{,optional inputs});
 mpc0.init;
 ```
 
-where $A$, $B$ are system dynamics and $Q$, $R$, and $P$ are cost parameters in a linear MPC design setting, respectively. To generate the ```C-code``` using ```MATLAB```, run:
+where $A$, $B$ are system dynamics and $Q$, $R$, and $P$ are cost parameters in a linear MPC design setting, respectively. 
+
+To generate the ```C-code``` using ```MATLAB```, run:
 
 ```matlab
 mpc0.getMPTfunc;
