@@ -27,7 +27,7 @@ $$
 One can construct an object of the class ``peMPC`` in MATLAB by calling:
 
 ```matlab
-mpc0 = peMPC(A,B,Q,R,P,{,optional inputs});
+mpc0 = peMPC(A,B,Q,R,P,{optional inputs});
 mpc0.init;
 ```
 
