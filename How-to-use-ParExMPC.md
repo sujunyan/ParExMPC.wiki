@@ -133,4 +133,4 @@ figure (2), stairs([1:100],U)
 
 ## Embedded System DEMO
 
-To implement the generated C-code on the embedded system, check our _Arduino Example_ located in the folder [arduino example](examples/arduino_example).
+To implement the generated C-code on the embedded system, check our _Arduino Example_ located in the folder: ```examples/arduino_example```.
