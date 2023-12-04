@@ -1,4 +1,4 @@
-##  ParExMPC R20231202
+##  ParExMPC R20231203
 
 ### Improvements/changes:
 * Introduced real-time close-to-optimal parallel explicit MPC design.
