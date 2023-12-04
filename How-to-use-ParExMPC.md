@@ -158,17 +158,25 @@ model.x.terminalPenalty = model.LQRPenalty;
 N = 5;
 mpt_ctrl = MPCController(model, N);
 mpt_ectrl = mpt_ctrl.toExplicit;
+```
 
-%% Comment/Uncomment required option:
+Then one can build the ParExMPC controller directly by using the function ```mpt2parexmpc```---either translating from the model object ```LTISystem``` by typing:
 
-%% OPTION 1: Translate MPT-based LTI system to ParExMPC-based MPC controller:
+```matlab
 mpc_ctrl = mpt2parexmpc( model, 'N', N );
+```
 
-%% OPTION 2: Translate MPT-based non-explicit MPC controller to ParExMPC-based MPC controller:
-mpc_ctrl = mpt2parexmpc( mpt_ctrl );
+or from the model stored in the object ```MPCController``` (```ExplicitMPCController```) by typing:
 
-%% OPTION 3: Translate MPT-based explicit MPC controller to ParExMPC-based MPC controller:
-mpc_ctrl = mpt2parexmpc( mpt_ectrl ) ;
+```matlab
+mpc_ctrl = mpt2parexmpc( mpt_ctrl );  % for non-explicit MPC controller
+mpc_ctrl = mpt2parexmpc( mpt_ectrl ); % for explicit MPC controller
+```
+
+The optional ParExMPC options are still available by typing:
+```matlab
+mpc_ctrl = mpt2parexmpc( mpt_ctrl, 'cons_mul',0.5,'mptSolver','mpqp' );
+```
 
 %% OPTION 4: Translate MPT-based non-explicit MPC controller to ParExMPC-based MPC controller:
 mpc_ctrl = mpt2parexmpc( mpt_ctrl, 'cons_mul',0.5,'mptSolver','mpqp' );
