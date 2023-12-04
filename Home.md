@@ -4,11 +4,17 @@ ParExMPC is an open-source toolbox for real-time close-to-optimal Model Predicti
 
 ## Table of Contents
 
+- [What is ParExMPC](#What-is-ParExMPC)
 - [Contact](#Contact)
 - [License](#License)
 - [Installation and maintenance](#Installation-and-maintenance)
 - [How to use ParExMPC](#How-to-use-ParExMPC)
 - [References](#References)
+
+## What is ParExMPC
+ParExMPC is an open-source C-code library centered around a real-time Model Predictive Control (MPC) algorithm tailored for managing large-scale, structured linear systems featuring polytopic state and control constraints. ParExMPC toolbox implements a parallel suboptimal MPC approach that takes the current state measurement as input and computes a suboptimal control by evaluating a finite number of piecewise affine functions. These functions correspond to the explicit solution maps of small-scale multi-parametric Quadratic Programming (QP) problems.
+The designed feedback controller intentionally prioritizes suboptimal performance to meet real-time constraints within the allotted time frame. Furthermore, ParExMPC provides a lower bound for the fixed number of iterations within the algorithm, ensuring closed-loop asymptotic stability. 
+Numerical simulations demonstrated the scalability of our toolbox to systems with a substantial number of decision variables and extended control horizons. These system sizes significantly surpass the capabilities of existing optimal Explicit MPC controllers. Moreover, the ParExMPC toolbox showcases superior runtime performance compared to state-of-the-art implementations of implicit MPC controllers (i.e., those using online optimization).
 
 ##  Contact
 Questions and comments should be addressed to:
