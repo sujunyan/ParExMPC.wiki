@@ -175,24 +175,26 @@ mpc_ctrl = mpt2parexmpc( mpt_ectrl ); % for explicit MPC controller
 
 The optional ParExMPC options are still available by typing:
 ```matlab
-mpc_ctrl = mpt2parexmpc( mpt_ctrl, 'cons_mul',0.5,'mptSolver','mpqp' );
+mpc_ctrl = mpt2parexmpc( mpt_ctrl, 'N', N, 'cons_mul',0.5,'mptSolver','mpqp' ); % for LTISytem
+mpc_ctrl = mpt2parexmpc( mpt_ctrl, 'cons_mul',0.5,'mptSolver','mpqp' ); % for MPCController
 ```
 
-%% OPTION 4: Translate MPT-based non-explicit MPC controller to ParExMPC-based MPC controller:
-mpc_ctrl = mpt2parexmpc( mpt_ctrl, 'cons_mul',0.5,'mptSolver','mpqp' );
+One can also directly use the tailored functions. For translating from the model object ```LTISystem``` by typing:
 
-%% OPTION 5: Translate MPT-based LTI system to ParExMPC-based MPC controller:
-mpc_ctrl = mpt2parexmpc( mpt_ctrl, 'N', N, 'cons_mul',0.5,'mptSolver','mpqp' );
+```matlab
+mpc_ctrl = model_mpt2parexmpc( model, N );
+```
 
-%% OPTION 6: Translate MPT-based LTI system to ParExMPC-based MPC controller:
-mpc0 = model_mpt2parexmpc( model, N );
+and for object ```MPCController``` (```ExplicitMPCController```) by typing:
 
-%% OPTION 7: Translate MPT-based non-explicit MPC controller to ParExMPC-based MPC controller:
-mpc0 = controller_mpt2parexmpc( mpt_ctrl );
+```matlab
+mpc_ctrl = controller_mpt2parexmpc( mpt_ctrl );
+```
 
-% use the ParExMPC interface ------
-% call help peMPC to see available optional parameters.
-mpc0 = mpc0.build;
+Finally, one can build the ParExMPC controller by typing:
+
+```matlab
+mpc_ctrl = mpc_ctrl.build;
 ```
 
 For more technical details run DEMO in:
