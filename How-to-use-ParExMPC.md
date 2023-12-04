@@ -131,6 +131,69 @@ figure (1), hold on, stairs([1:100],X(1,:)), stairs([1:100],X(2,:))
 figure (2), stairs([1:100],U)
 ```
 
+
+
+## Users of MPT3 toolbox
+
+The users who are familiar with the MPT3 toolbox can benefit from the functions implemented in MPT interface (```mpt_interface```). Consider the following MPC design problem as follows:
+
+```matlab
+% define the problem ------
+A = [0.7115,-0.4345; 0.4345, 0.8853];
+B = [0.2173;0.0573];
+Q = [10,0;0,10];
+R = 1;
+umin = -5; umax = 5;
+N = 3;
+x0 = [10;0];
+
+% define the problem in MPT toolbox ------
+model = LTISystem('A',A,'B',B);
+model.u.min = umin;
+model.u.max = umax;
+model.x.penalty = QuadFunction(Q);
+model.u.penalty = QuadFunction(R);
+model.x.with('terminalPenalty');
+model.x.terminalPenalty = model.LQRPenalty;
+N = 5;
+mpt_ctrl = MPCController(model, N);
+mpt_ectrl = mpt_ctrl.toExplicit;
+
+%% Comment/Uncomment required option:
+
+%% OPTION 1: Translate MPT-based LTI system to ParExMPC-based MPC controller:
+mpc_ctrl = mpt2parexmpc( model, 'N', N );
+
+%% OPTION 2: Translate MPT-based non-explicit MPC controller to ParExMPC-based MPC controller:
+mpc_ctrl = mpt2parexmpc( mpt_ctrl );
+
+%% OPTION 3: Translate MPT-based explicit MPC controller to ParExMPC-based MPC controller:
+mpc_ctrl = mpt2parexmpc( mpt_ectrl ) ;
+
+%% OPTION 4: Translate MPT-based non-explicit MPC controller to ParExMPC-based MPC controller:
+mpc_ctrl = mpt2parexmpc( mpt_ctrl, 'cons_mul',0.5,'mptSolver','mpqp' );
+
+%% OPTION 5: Translate MPT-based LTI system to ParExMPC-based MPC controller:
+mpc_ctrl = mpt2parexmpc( mpt_ctrl, 'N', N, 'cons_mul',0.5,'mptSolver','mpqp' );
+
+%% OPTION 6: Translate MPT-based LTI system to ParExMPC-based MPC controller:
+mpc0 = model_mpt2parexmpc( model, N );
+
+%% OPTION 7: Translate MPT-based non-explicit MPC controller to ParExMPC-based MPC controller:
+mpc0 = controller_mpt2parexmpc( mpt_ctrl );
+
+% use the ParExMPC interface ------
+% call help peMPC to see available optional parameters.
+mpc0 = mpc0.build;
+```
+
+For more technical details run DEMO in:
+```matlab
+run_toy_example_using_mpt
+```
+
+
+
 ## Embedded System DEMO
 
 To implement the generated C-code on the embedded system, check our _Arduino Example_ located in the folder: ```examples/arduino_example```.
