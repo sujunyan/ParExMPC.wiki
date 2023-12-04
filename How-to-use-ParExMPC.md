@@ -3,6 +3,7 @@
 - [Problem formulation](#Problem-formulation)
 - [Getting Started](#Getting-Started)
 - [Tutorial example](#tutorial-example)
+- [Interface for MPT toolbox](#Interface-for-MPT-toolbox)
 - [Embedded System DEMO](#Embedded-System-DEMO)
 
 ## Problem formulation
@@ -132,10 +133,9 @@ figure (2), stairs([1:100],U)
 ```
 
 
+## Interface for MPT toolbox
 
-## Users of MPT3 toolbox
-
-The users who are familiar with the MPT3 toolbox can benefit from the functions implemented in MPT interface (```mpt_interface```). Consider the following MPC design problem as follows:
+The users who are familiar with the MPT toolbox can benefit from the functions implemented in MPT interface (```mpt_interface```). Consider the following MPC design problem as follows:
 
 ```matlab
 % define the problem ------
