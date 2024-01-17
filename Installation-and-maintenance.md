@@ -11,6 +11,8 @@ We strongly recommend installing MPTplus using a [tbxManager](https://www.tbxman
 
 Otherwise, manually [download the latest release](https://github.com/sujunyan/ParExMPC/releases) of the ParExMPC package, unpack the package in the target directory, and set and save the corresponding path in MATLAB. 
 
+Alternatively, the Git-users may ``clone`` the the tip commit from branch ``release``.
+
 ###  Updating
 
 To update the ParExMPC call:
