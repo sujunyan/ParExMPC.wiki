@@ -9,9 +9,9 @@ We strongly recommend installing MPTplus using a [tbxManager](https://www.tbxman
 
     tbxmanager install parexmpc
 
-Otherwise, [download the latest release](https://github.com/sujunyan/ParExMPC/releases) of the ParExMPC package, unpack the package in the target directory, and set and save the corresponding path in MATLAB. In `MATLAB`, in its `Command Window` call:
+Otherwise, [download the latest release](https://github.com/sujunyan/ParExMPC/releases) of the ParExMPC package, unpack the package in the target directory, and set and save the corresponding path in MATLAB. In `MATLAB` navigate into the target directory and type in `MATLAB Command Window` the command:
 
-    TODO
+    addpath(genpath('.'));
 
 ###  Updating
 
