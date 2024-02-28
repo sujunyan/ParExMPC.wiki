@@ -11,7 +11,7 @@ We strongly recommend installing MPTplus using a [tbxManager](https://www.tbxman
 
 Otherwise, [download the latest release](https://github.com/sujunyan/ParExMPC/releases) of the ParExMPC package, unpack the package in the target directory, and set and save the corresponding path in MATLAB. For example, to save the path in `MATLAB`, navigate into the target directory and type in `MATLAB Command Window` the command:
 
-    addpath(genpath('.'));
+    addpath(genpath('.'))
 
 ###  Updating
 
