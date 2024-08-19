@@ -140,7 +140,8 @@ To enable the parallel evaluation use the attribute ``par_flag``:
 ```matlab
 mpc0 = peMPC(A,B,Q,R,P,'par_flag', true, 'par_threshold', 20);
 ```
-Here, the parallel evaluation is enabled only when the option `par_flag` is true and the time horizon is larger than the value of `par_threshold`.
+Here, the parallel evaluation is enforced by option `par_flag` equal to `true` and the value of MPC prediction horizon _N_ is larger than the value of `par_threshold`. 
+**Note**, the default setting for parallel evaluation `par_flag` is `true` if MPC prediction horizon _N_ is larger or equal to 20. 
 
 ## Interface for MPT toolbox
 
