@@ -138,8 +138,9 @@ figure (2), stairs([1:100],U)
 To enable/disable parallel evaluation use the attributes:
 
 ```matlab
-[z,lam,u0] = peMPC_controller_mex(x0,maxiter,tol,z,lam);
+mpc0 = peMPC(A,B,Q,R,P,'par_flag', true, 'par_threshold', 20);
 ```
+Here, the parallel evaluation is enabled only when the option `par_flag` is true and the time horizon is larger than the value of `par_threshold`.
 
 ## Interface for MPT toolbox
 
