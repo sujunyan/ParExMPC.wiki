@@ -135,7 +135,7 @@ figure (2), stairs([1:100],U)
 
 ## How to enable/disable parallel evaluation
 
-To enable/disable parallel evaluation use the attributes:
+To enable the parallel evaluation use the attribute ``par_flag``:
 
 ```matlab
 mpc0 = peMPC(A,B,Q,R,P,'par_flag', true, 'par_threshold', 20);
