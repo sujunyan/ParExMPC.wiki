@@ -133,6 +133,14 @@ figure (2), stairs([1:100],U)
 ```
 
 
+## How to enable/disable parallel evaluation
+
+To enable/disable parallel evaluation use the attributes:
+
+```matlab
+[z,lam,u0] = peMPC_controller_mex(x0,maxiter,tol,z,lam);
+```
+
 ## Interface for MPT toolbox
 
 The users who are familiar with the MPT toolbox can benefit from the functions implemented in MPT interface (```mpt_interface```). Consider the following MPC design problem as follows:
