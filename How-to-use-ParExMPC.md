@@ -133,7 +133,7 @@ figure (2), stairs([1:100],U)
 ```
 
 
-## How to enable/disable parallel evaluation
+## How to enable/disable parallel computing 
 
 To enable the parallel evaluation use the attribute ``par_flag``:
 
