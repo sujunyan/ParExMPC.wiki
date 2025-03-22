@@ -32,11 +32,14 @@ BibTex entry for use in Latex with:
 
     @article{ParExMPC,
     author = {Yuning Jiang and Kristina Fedorova and Junyan Su and Juraj Oravec and Boris Houska and Colin N. Jones},
-    title = {Fast and Lightweight: A Real-Time Parallelizable MPC for Embedded Systems (under review)},
+    title = {Fast and Lightweight: A Real-Time Parallelizable MPC for Embedded Systems},
     journal = {European Journal of Control},
     publisher = {Elsevier},
     issn = {1099-1514},
-    year = {2024}
+    pages = {101217},
+    volume = {83},
+    year = {2024},
+    doi = {https://doi.org/10.1016/j.ejcon.2025.101217},
     } 
 
 ## Installation and maintenance
