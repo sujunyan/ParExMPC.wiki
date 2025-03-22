@@ -26,7 +26,8 @@ Disclaimer: ParExMPC toolbox is licensed under the [MIT License](https://opensou
 
 ###  How to cite ParExMPC
 
-ParExMPC is introduced in the paper submitted to the journal [Optimal Control Applications and Methods](https://onlinelibrary.wiley.com/journal/10991514).
+ParExMPC is introduced in the paper [Yuning Jiang - Kristína Fedorová - Junyan Su - Juraj Oravec - Boris Houska - Colin N. Jones: Fast and Lightweight: A Real-Time Parallelizable MPC for Embedded Systems, European Journal of Control, 2025.
+](https://doi.org/10.1016/j.ejcon.2025.101217).
 
 BibTex entry for use in Latex with:
 
