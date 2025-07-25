@@ -5,7 +5,7 @@ ParExMPC depends on [MPT toolbox](https://www.mpt3.org/) and its dependencies.
 
 ### Installation instructions
 
-We strongly recommend installing MPTplus using a [tbxManager](https://www.tbxmanager.com/) by typing:
+We strongly recommend installing ParExMPC using a [tbxManager](https://www.tbxmanager.com/) by typing:
 
     tbxmanager install parexmpc
 
