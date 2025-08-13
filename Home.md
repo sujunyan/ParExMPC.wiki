@@ -18,7 +18,7 @@ Numerical simulations demonstrated the scalability of our toolbox to systems wit
 
 ##  Contact
 Questions and comments should be addressed to:
-[Yuning Jiang](https://people.epfl.ch/yuning.jiang?lang=en), [Kristina Fedorova](https://www.uiam.sk/~oravec/?show_id=3&lang=en), [Junyan Su](XXX-TODO), [Juraj Oravec](https://www.uiam.sk/~oravec/?show_id=3&lang=en), [Boris Houska](https://faculty.sist.shanghaitech.edu.cn/faculty/boris/), [Colin N. Jones](https://people.epfl.ch/colin.jones).
+[Yuning Jiang](https://people.epfl.ch/yuning.jiang?lang=en), [Kristina Fedorova](https://www.uiam.sk/~oravec/?show_id=3&lang=en), [Junyan Su](https://sujunyan.github.io/), [Juraj Oravec](https://www.uiam.sk/~oravec/?show_id=3&lang=en), [Boris Houska](https://faculty.sist.shanghaitech.edu.cn/faculty/boris/), [Colin N. Jones](https://people.epfl.ch/colin.jones).
 
 ##  License 
 
