@@ -16,7 +16,7 @@ $$
 \begin{align*} 
 &\text{minimize}\;& (x_N - x_{r})^T P (x_N - x_{r})& + 
     \sum_{k=0}^{N-1} (x_k-x_r)^T Q (x_k-x_r) + (u_k - u_r)^T R (u_k - u_r) \\
-&\text{subject to}\;&  x_{k+1} &= Ax_k+Bx_k& \\
+&\text{subject to}\;&  x_{k+1} &= Ax_k+Bu_k& \\
 &&y_{min} &\leq Cx_k+Du_k \leq y_{max} \\
 &&u_{min} &\leq u_k\leq u_{max}
 \end{align*}
