@@ -3,8 +3,8 @@ _**ALADIN magic lamp enlightens the darkness through deeper knowledge**_, a.k.a.
 ## Core references on real-time MPC design using the ALADIN method:
 
 * [B. Houska - J. Frasch - M. Diehl: An augmented Lagrangian based algorithm for distributed nonconvex optimization. SIAM Journal on Optimization, vol. 26, pp. 1101-1127, 2016.](https://epubs.siam.org/doi/abs/10.1137/140975991?journalCode=sjope8) - core paper introducing the ALADIN method.
-* [Y. Jiang - J. Oravec - B. Houska - M. Kvasnica: Parallel MPC for Linear Systems with Input Constraints. IEEE Transactions on Automatic Control, vol. 66, pp. 3401-3408, 2021.](https://ieeexplore.ieee.org/document/9184106) - core reference for theoretical backgrounds of ParExMPC toolbox implementation.
-* Y. Jiang - K. Fedorova - J. Su - J. Oravec - B. Houska - C.N. Jones: Fast and Lightweight: A Real-Time Parallelizable MPC for Embedded Systems. European Journal of Control, 2024 (under review).
+* [Y. Jiang - J. Oravec - B. Houska - M. Kvasnica: Parallel MPC for Linear Systems with Input Constraints. IEEE Transactions on Automatic Control, vol. 66, pp. 3401-3408, 2021.](https://ieeexplore.ieee.org/document/9184106) - core reference for the theoretical backgrounds of ParExMPC toolbox implementation.
+* [Y. Jiang - K. Fedorova - J. Su - J. Oravec - B. Houska - C.N. Jones: Fast and Lightweight: A Real-Time Parallelizable MPC for Embedded Systems. European Journal of Control, European Journal of Control, zv. 83, 2025.](https://www.sciencedirect.com/science/article/pii/S0947358025000457) - 
 
 ## Overview of ALADIN-based MPC design:
 
