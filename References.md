@@ -4,8 +4,7 @@ _**ALADIN magic lamp enlightens the darkness through deeper knowledge**_, a.k.a.
 
 * [B. Houska - J. Frasch - M. Diehl: An augmented Lagrangian based algorithm for distributed nonconvex optimization. SIAM Journal on Optimization, vol. 26, pp. 1101-1127, 2016.](https://epubs.siam.org/doi/abs/10.1137/140975991?journalCode=sjope8) - core paper introducing the ALADIN method.
 * [Y. Jiang - J. Oravec - B. Houska - M. Kvasnica: Parallel MPC for Linear Systems with Input Constraints. IEEE Transactions on Automatic Control, vol. 66, pp. 3401-3408, 2021.](https://ieeexplore.ieee.org/document/9184106) - core reference for the theoretical backgrounds of ParExMPC toolbox implementation.
-* [Y. Jiang - K. Fedorova - J. Su - J. Oravec - B. Houska - C.N. Jones: Fast and Lightweight: A Real-Time Parallelizable MPC for Embedded Systems. European Journal of Control, European Journal of Control, zv. 83, 2025.](https://www.sciencedirect.com/science/article/pii/S0947358025000457) - 
-* [Y. Jiang – K. Fedorová – R. Schwan – J. Oravec – C. Jones: Distributed Real-Time Cooperative Model Predictive Control. IEEE Transactions on Automatic Control, str. 1–8, 2026.](https://ieeexplore.ieee.org/document/11487945) - 
+* [Y. Jiang – K. Fedorová – R. Schwan – J. Oravec – C. Jones: Distributed Real-Time Cooperative Model Predictive Control. IEEE Transactions on Automatic Control, str. 1–8, 2026.](https://ieeexplore.ieee.org/document/11487945) - state constraints handling using the relaxed recentered logarithmic barrier Function
 
 
 ## Overview of ALADIN-based MPC design:
@@ -30,6 +29,7 @@ _**ALADIN magic lamp enlightens the darkness through deeper knowledge**_, a.k.a.
 * [Roman Kohút - Erika Pavlovičová - Kristina Fedorová - Juraj Oravec - Michal Kvasnica: Real-Time Deep-Learning-Driven Parallel MPC. 62nd IEEE Conference on Decision and Control (CDC), Singapore, pp. 7413-7419, 2024.](https://ieeexplore.ieee.org/document/10383283) - a control method approximating the optimal solution of the distributed optimization problems in the ALADIN-based parallel MPC design framework using the deep learning policy.
 
 ## Tailored applications and case studies of the ALADIN method
+* [Y. Jiang - K. Fedorova - J. Su - J. Oravec - B. Houska - C.N. Jones: Fast and Lightweight: A Real-Time Parallelizable MPC for Embedded Systems. European Journal of Control, European Journal of Control, zv. 83, 2025.](https://www.sciencedirect.com/science/article/pii/S0947358025000457) - implementation and extensive case-study on the parallel explicit MPC
 * [A. Engelmann - T. Mühlpfordt - Y. Jiang - B. Houska - T. Faulwasser: Distributed AC optimal power flow using ALADIN. IFAC-PapersOnLine, vol. 50, pp. 5536-5541, 2017.](https://www.sciencedirect.com/science/article/pii/S2405896317315823) - application of the ALADIN method to AC optimal power flow problem.
 * [A. Engelmann - Y. Jiang - T. Mühlpfordt - B. Houska - T. Faulwasser: Toward distributed OPF using ALADIN. IEEE Transactions on Power Systems 34 (1), pp. 584-594, 2018.](https://ieeexplore.ieee.org/document/8450020) - application of the ALADIN method to non-convex AC optimal power flow problems in a distributed fashion.
 * [Y. Jiang - P. Sauerteig - B. Houska - K. Worthmann: Distributed optimization using ALADIN for MPC in smart grids. IEEE Transactions on Control Systems Technology 29 (5), pp. 2142-2152, 2020.](https://ieeexplore.ieee.org/document/9248021) - the ALADIN method tailored to solve optimization problems arising in smart grids.
